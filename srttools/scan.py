@@ -889,7 +889,7 @@ def list_scans(datadir, dirlist):
     return scan_list
 
 
-class Scan(Table):
+class Scan():
     """Class containing a single scan."""
 
     def __init__(
